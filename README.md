@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0C2C55&height=160&section=header&text=Tzina%20N.%20Dayrit&fontSize=35&fontColor=ffffff" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=213448&height=160&section=header&text=Tzina%20N.%20Dayrit&fontSize=35&fontColor=ffffff" />
 
 ###  BS Computer Science Student | Aspiring Web & System Developer
 
@@ -70,7 +70,7 @@ I enjoy creating **structured systems**, especially dashboards, admin panels, an
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0C2C55&height=120&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=213448&height=120&section=footer" />
 
 ✨ *Always learning. Always building.* ✨
 
