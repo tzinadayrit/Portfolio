@@ -7,7 +7,7 @@
 
 </div>
 
----
+
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 </div>
 
----
+
 
 ##  About Me
 I am a **Bachelor of Science in Computer Science** student with a strong interest in  
@@ -24,7 +24,6 @@ I am a **Bachelor of Science in Computer Science** student with a strong interes
 
 I enjoy creating systems that are **user-friendly, functional, and well-structured**, especially dashboards and admin-user based applications.
 
----
 
 ##  Tech Stack
 <table>
@@ -56,7 +55,6 @@ I enjoy creating systems that are **user-friendly, functional, and well-structur
 </tr>
 </table>
 
----
 
 ##  Featured Projects
 
@@ -68,7 +66,6 @@ I enjoy creating systems that are **user-friendly, functional, and well-structur
 ✔ Activity logs  
 ✔ LocalStorage-based data handling  
 
----
 
 ###  Restaurant Reservation System
 > A system for reserving tables and managing food orders online.
@@ -77,19 +74,16 @@ I enjoy creating systems that are **user-friendly, functional, and well-structur
 ✔ Admin dashboard  
 ✔ User-friendly layout  
 
----
 
 ##  Academic Background
 - **Degree:** Bachelor of Science in Computer Science  
 - **Year Level:** 3rd Year College Student  
 
----
 
 ##  Let’s Connect
  **GitHub:** https://github.com/tzinadayrit  
- **Email:** *(add your email here)*  
+ **Email:** *tzinadayrit4@gmail.com*  
 
----
 
 <div align="center">
 
