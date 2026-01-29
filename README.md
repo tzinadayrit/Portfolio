@@ -1,92 +1,77 @@
 <div align="center">
 
-#  Tzina N. Dayrit  
-### BS Computer Science Student  
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0E76A8&height=160&section=header&text=Nelliesa%20N.%20Dayrit&fontSize=35&fontColor=ffffff" />
 
- *Aspiring System & Web Developer*  
+### 💻 BS Computer Science Student | Aspiring Web & System Developer
 
 </div>
 
-
+---
 
 <div align="center">
 
-![GitHub followers](https://img.shields.io/github/followers/tzinadayrit?style=social)
-![Profile Views](https://komarev.com/ghpvc/?username=tzinadayrit)
+![GitHub followers](https://img.shields.io/github/followers/tzinadayrit?style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=tzinadayrit&style=for-the-badge)
+![GitHub stars](https://img.shields.io/github/stars/tzinadayrit?style=for-the-badge)
 
 </div>
 
-
+---
 
 ##  About Me
-I am a **Bachelor of Science in Computer Science** student with a strong interest in  
-**system development, web-based applications, and problem-solving**.
+ I am a **Bachelor of Science in Computer Science** student passionate about  
+**system development, web applications, and logical problem-solving**.
 
-I enjoy creating systems that are **user-friendly, functional, and well-structured**, especially dashboards and admin-user based applications.
+I enjoy creating **structured systems**, especially dashboards, admin panels, and user-focused applications that solve real-world problems.
 
+---
 
 ##  Tech Stack
-<table>
-<tr>
-<td>
+<div align="center">
 
-###  Languages  
-- HTML  
-- CSS  
-- JavaScript  
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
 
-</td>
-<td>
+</div>
 
-###  Tools  
-- Git & GitHub  
-- VS Code  
-
-</td>
-<td>
-
-###  Concepts  
-- System Design  
-- CRUD Operations  
-- Local Storage  
-- Admin & User Pages  
-
-</td>
-</tr>
-</table>
-
+---
 
 ##  Featured Projects
 
 ###  Pet Management System
-> A web-based system for managing pets, feeding reminders, medicine schedules, and vet appointments.
+> A web-based system designed to manage pet profiles, feeding reminders, medicine schedules, and vet appointments.
 
-✔ User & Admin pages  
+✔ Admin & User pages  
+✔ Activity logs & reminders  
 ✔ Dashboard summary  
-✔ Activity logs  
-✔ LocalStorage-based data handling  
+✔ LocalStorage data handling  
 
+---
 
 ###  Restaurant Reservation System
-> A system for reserving tables and managing food orders online.
+> A reservation system that allows users to reserve tables and manage food orders.
 
-✔ Order & reservation history  
+✔ Reservation history  
 ✔ Admin dashboard  
-✔ User-friendly layout  
+✔ Clean UI layout  
 
+---
 
-##  Academic Background
-- **Degree:** Bachelor of Science in Computer Science  
-- **Year Level:** 3rd Year College Student  
+##  Education
+ **Bachelor of Science in Computer Science**  
+ *3rd Year College Student*
 
+---
 
-##  Let’s Connect
+##  Contact Me
  **GitHub:** https://github.com/tzinadayrit  
  **Email:** *tzinadayrit4@gmail.com*  
 
+---
 
 <div align="center">
 
-✨ *This portfolio is continuously updated as I grow as a developer.* ✨
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0E76A8&height=120&section=footer" />
+
+✨ *Always learning. Always building.* ✨
 
 </div>
