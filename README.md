@@ -1,9 +1,9 @@
 <div align="center">
 
-# 👩‍💻 Tzina N. Dayrit  
+#  Tzina N. Dayrit  
 ### BS Computer Science Student  
 
-🌐 *Aspiring System & Web Developer*  
+ *Aspiring System & Web Developer*  
 
 </div>
 
@@ -18,7 +18,7 @@
 
 ---
 
-## ✨ About Me
+##  About Me
 I am a **Bachelor of Science in Computer Science** student with a strong interest in  
 **system development, web-based applications, and problem-solving**.
 
@@ -26,12 +26,12 @@ I enjoy creating systems that are **user-friendly, functional, and well-structur
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 <table>
 <tr>
 <td>
 
-### 💻 Languages  
+###  Languages  
 - HTML  
 - CSS  
 - JavaScript  
@@ -39,14 +39,14 @@ I enjoy creating systems that are **user-friendly, functional, and well-structur
 </td>
 <td>
 
-### 🧰 Tools  
+###  Tools  
 - Git & GitHub  
 - VS Code  
 
 </td>
 <td>
 
-### 📚 Concepts  
+###  Concepts  
 - System Design  
 - CRUD Operations  
 - Local Storage  
@@ -58,9 +58,9 @@ I enjoy creating systems that are **user-friendly, functional, and well-structur
 
 ---
 
-## 📂 Featured Projects
+##  Featured Projects
 
-### 🐾 Pet Management System
+###  Pet Management System
 > A web-based system for managing pets, feeding reminders, medicine schedules, and vet appointments.
 
 ✔ User & Admin pages  
@@ -70,7 +70,7 @@ I enjoy creating systems that are **user-friendly, functional, and well-structur
 
 ---
 
-### 🍽️ Restaurant Reservation System
+###  Restaurant Reservation System
 > A system for reserving tables and managing food orders online.
 
 ✔ Order & reservation history  
@@ -79,15 +79,15 @@ I enjoy creating systems that are **user-friendly, functional, and well-structur
 
 ---
 
-## 🎓 Academic Background
+##  Academic Background
 - **Degree:** Bachelor of Science in Computer Science  
 - **Year Level:** 3rd Year College Student  
 
 ---
 
-## 📫 Let’s Connect
-📌 **GitHub:** https://github.com/tzinadayrit  
-📧 **Email:** *(add your email here)*  
+##  Let’s Connect
+ **GitHub:** https://github.com/tzinadayrit  
+ **Email:** *(add your email here)*  
 
 ---
 
