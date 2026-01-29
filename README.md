@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0E76A8&height=160&section=header&text=Nelliesa%20N.%20Dayrit&fontSize=35&fontColor=ffffff" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FEEAC9&height=160&section=header&text=Tzina%20N.%20Dayrit&fontSize=35&fontColor=ffffff" />
 
-### 💻 BS Computer Science Student | Aspiring Web & System Developer
+###  BS Computer Science Student | Aspiring Web & System Developer
 
 </div>
 
@@ -20,7 +20,7 @@
 
 ##  About Me
  I am a **Bachelor of Science in Computer Science** student passionate about  
-**system development, web applications, and logical problem-solving**.
+**system development, web applications, and problem-solving**.
 
 I enjoy creating **structured systems**, especially dashboards, admin panels, and user-focused applications that solve real-world problems.
 
@@ -70,7 +70,7 @@ I enjoy creating **structured systems**, especially dashboards, admin panels, an
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0E76A8&height=120&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FEEAC9&height=120&section=footer" />
 
 ✨ *Always learning. Always building.* ✨
 
